@@ -77,5 +77,5 @@ A React Native app for student club discovery, with Google Calendar sync, secure
 
 ### GitHub Stats
 
-![Gigi's GitHub stats](./profile/stats.svg)
+[![Gigi's GitHub stats](https://github-stats-extended.vercel.app/api?username=GigiRurua)](https://github.com/stats-organization/github-stats-extended)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=GigiRurua&hide_border=true)
