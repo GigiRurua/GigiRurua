@@ -64,9 +64,9 @@ A 6-person team project that identifies which product caused an injury in CPSC N
 
 **[Airbnb Premium Listing Classifier](https://github.com/GigiRurua/airbnb-premium-listing-classifier)**: Decision Tree (83.6% accuracy, F1 0.627) vs. neural network (F1 0.650) on 28,000+ NYC listings, with a fairness review of neighborhood as a proxy variable.
 
-**[SlideGen-AI](https://github.com/GigiRurua/SlideGen-AI-Hackathon)** (1st of 60+ students, St. John's Hacks 2026): turns spoken lectures into PowerPoint slides with OpenAI Whisper and Claude.
+**[SlideGen-AI](https://github.com/GigiRurua/slidegen-ai-hackathon)** (1st of 60+ students, St. John's Hacks 2026): turns spoken lectures into PowerPoint slides with OpenAI Whisper and Claude.
 
-**[CampusCircle](https://github.com/GigiRurua/CampusCircle)** (1st of 60+ students, St. John's Hacks 2025): React Native club-discovery app with Google Calendar sync, secure login, and group chat.
+**[CampusCircle](https://github.com/GigiRurua/campus-circle-club-app)** (1st of 60+ students, St. John's Hacks 2025): React Native club-discovery app with Google Calendar sync, secure login, and group chat.
 
 ---
 
